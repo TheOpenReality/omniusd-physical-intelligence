@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying TheOmniUSD technical report when using this software."
 title: "TheOmniUSD Physical Intelligence"
 type: software
-repository-code: "https://github.com/TheOpenReality/omniusd-physical-intelligence-"
+repository-code: "https://github.com/TheOpenReality/omniusd-physical-intelligence"
 url: "https://theopenreality.github.io/TheOmniUSD/"
 license: Apache-2.0
 authors:
