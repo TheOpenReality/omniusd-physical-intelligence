@@ -1,0 +1,62 @@
+[
+  {
+    "type": "file",
+    "oid": "0f15fc6eb40de95f093914b7f024530423cc8779",
+    "size": 2903459,
+    "lfs": {
+      "oid": "4ef9a62a7fb39b49e1eec6acdc3e5e1ed2488411f878a1c88de41c39d11488c1",
+      "size": 2903459,
+      "pointerSize": 132
+    },
+    "xetHash": "389bfb5ce361265a91ddc1037c32285bd9d13418f80ee51c12ad41d613867930",
+    "path": "Assets/Material/material_0118/Cherry_BaseColor.png"
+  },
+  {
+    "type": "file",
+    "oid": "8c68ddec863fbfd8698f6ee470cf74dcc909dba6",
+    "size": 4856749,
+    "lfs": {
+      "oid": "01236a8842e811d2c6520ab7a808aebe3031dd88d77e26302adb66292daf1363",
+      "size": 4856749,
+      "pointerSize": 132
+    },
+    "xetHash": "e55538c70e4e4bb1b21ddb5268d21501fc1e2e62f7914585a26264e77b6ace23",
+    "path": "Assets/Material/material_0135/Walnut_Planks_BaseColor.png"
+  },
+  {
+    "type": "file",
+    "oid": "bd542eab6b1225f61209ff6aef8aa1e097f7db9c",
+    "size": 5695869,
+    "lfs": {
+      "oid": "acee969e54e2b3b7bbb8015f8dbdf02b49bc523a11a24383e211a30b902d9fe3",
+      "size": 5695869,
+      "pointerSize": 132
+    },
+    "xetHash": "cf9dd33a17b093ad7c6cfaae7e865bfe3f057e94c20f1dfdfabfce05f634e3bc",
+    "path": "Assets/Material/material_0280/ov_wood_grain_b_01_basecolor.png"
+  },
+  {
+    "type": "file",
+    "oid": "996437be98facd07ec1130bf643edf8471bad795",
+    "size": 4206716,
+    "lfs": {
+      "oid": "cc96cc8fc5da5495ab44d243a9fe8b549cba7523c04e4c93ea3d2d643323b9d0",
+      "size": 4206716,
+      "pointerSize": 132
+    },
+    "xetHash": "e36c7f5f367c2c01af903145c195e8e800c589323ab1f3f64ce17d42d1c79201",
+    "path": "Assets/Material/material_0325/fine_woven_cotton_diff.jpg"
+  },
+  {
+    "type": "file",
+    "oid": "85a3f40a54e61241477b9fc189b95324bb98e108",
+    "size": 2216725,
+    "lfs": {
+      "oid": "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605",
+      "size": 2216725,
+      "pointerSize": 132
+    },
+    "xetHash": "f4b7ef4c5af72fc28dab39034c6f220b43df77bc771f29863163e4f83ae83460",
+    "path": "Assets/Material/material_0564/fineline_diff.jpg"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "ovens": "TheOpenReality/TheOmniUSD-100k",
+  "revision": "b776251b21fff2f2f7d79cdae500d6e8b5b4723c",
+  "food_release": "6.2",
+  "entry_points": {
+    "M1": "models/bd4/Q127956/microwave/microwave/content/microwave.usdc",
+    "M2": "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/side_hinged_dual_dial_microwave.usdc",
+    "M3": "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/built_in_drop_down_flatbed_microwave.usdc",
+    "M4": "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/microwave_family_drop.usdc",
+    "food": "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/sm_food_produce_sweetPotato_e01_01.usd"
+  },
+  "sha256": {
+    "USDROOT": {
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/built_in_drop_down_flatbed_microwave.usdc": "15a5e1ecd6dfe7506bf50a2c0ae3f7dac7c2f15f01578676f7944e5b332d0f73",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/payloads/built_in_drop_down_flatbed_microwave_base.usdc": "6aa674ff3ab64554e53d17ad47086c312476a81562b319369cdc1fd44a9cd649",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/payloads/built_in_drop_down_flatbed_microwave_meshes.usdc": "6cbbe530fa6715cf1aae78da2d040385a56b906ccab86f3e64461879a8a70a99",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/payloads/built_in_drop_down_flatbed_microwave_physics.usdc": "834747948923330172e2f841b35b03950a1d00fc035e9dc6d61c6d46ed69adc0",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/runnables/physics/mujoco.usda": "303e1c3dba630e8ff660be4816a7fc54c54495397c418433da978819d3863d21",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/runnables/physics/newton.usda": "d2c64b605d3431e4eb5e479708108f33eadc72067ea678dc97a1db2873483750",
+      "models/bd4/Q127956/built_in_drop_down_flatbed_microwave/built_in_drop_down_flatbed_microwave/content/runnables/physics/physx.usda": "229d73fd2ee3d0f019fef92bfd7e3149a7bcd5b2fa07bebb2299064a502643ad",
+      "models/bd4/Q127956/microwave/microwave/content/microwave.usdc": "6d22c851d8de10c7d22f655204144a830ff5aecf2cb1638613f0c91a92cc7013",
+      "models/bd4/Q127956/microwave/microwave/content/payloads/microwave_base.usdc": "207f0a911cd47c0d685c63fccfdbedee024c151a0165242d971e0210c041193c",
+      "models/bd4/Q127956/microwave/microwave/content/payloads/microwave_meshes.usdc": "a0a4d0fbef6446f363829ea272c47bfb04a0272f19ea24f7bc14a5f39df247d3",
+      "models/bd4/Q127956/microwave/microwave/content/payloads/microwave_physics.usdc": "7d59ce9ca191e5c80fe47cb560cf9797d36aab514b63e2503f73b5a7c27c8bcc",
+      "models/bd4/Q127956/microwave/microwave/content/runnables/physics/mujoco.usda": "90268530ff742d3d6efd4c2a801a7b64d4f89cf78b1c85234c467a8d64bf3037",
+      "models/bd4/Q127956/microwave/microwave/content/runnables/physics/newton.usda": "ba87997652ff83ff8e8cf0fdc9d2bb0128f375c5693c223a05ed754a6fac06fc",
+      "models/bd4/Q127956/microwave/microwave/content/runnables/physics/physx.usda": "23db341f7131e5117f6518cb5a4b6ed35ea63752c7647af207c0f26dc51c8309",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/microwave_family_drop.usdc": "252960d16ac5b0ef827a7921a5b5d5ca3446d5f8095b387b8a44dcaedc125a91",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/payloads/microwave_family_drop_base.usdc": "1b9aef65734e79c4a047a0737d8bdb7d1b13bf8d69df20742085df715cd2d307",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/payloads/microwave_family_drop_meshes.usdc": "e97243cd79f3d5cdb1c09dd54d693c888ea4a14f86148e79bef16fdbcce89ff1",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/payloads/microwave_family_drop_physics.usdc": "b84ddd9f40cc77bdea62c833aa277cb9c8366ec39a3ffe1c66a68d971fd8bb9b",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/runnables/physics/mujoco.usda": "57c1dd301c3c6a632bee489f3f1e771582760e3d02eaab98cd323740796eb7c0",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/runnables/physics/newton.usda": "06201964c18e4d40a972d626468270065195296a9937e2143f68a1991ec00fe1",
+      "models/bd4/Q127956/microwave_family_drop/microwave_family_drop/content/runnables/physics/physx.usda": "b5939f5df0471a47c73324ad4a99ec790047581e33c32986e7a495b11c1b90bf",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/payloads/side_hinged_dual_dial_microwave_base.usdc": "1dfdebc9af4fdd7a1e4cea62939e3fd1887660df306756a381b7d7fa32b7d08a",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/payloads/side_hinged_dual_dial_microwave_meshes.usdc": "e36fec8a920279ec36dea2a291e95f2f585527c1e8d139bf1f1e7b6ce61a0413",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/payloads/side_hinged_dual_dial_microwave_physics.usdc": "225c59d7a1c70896df23767f470f5a68b668bf7fc260f1d5a3541436e44d75e1",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/runnables/physics/mujoco.usda": "8ff93c3d571df2d320a9950be58cb39a097e721575e2b9d853d2e20e88d728db",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/runnables/physics/newton.usda": "d8e38a8e5aaeb1ebffe61f274941d11900c4a79012270f3a20ee510ba32630d5",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/runnables/physics/physx.usda": "bc28848390a7f665fdddbf37632c1e633c89045d1ae1cc2546148873d334ad7b",
+      "models/bd4/Q127956/side_hinged_dual_dial_microwave/side_hinged_dual_dial_microwave/content/side_hinged_dual_dial_microwave.usdc": "8df6e27bdb9a577407dac6d02ae757d97e7a2fc80aaee2d3e4a6ecb785cd1c0a"
+    },
+    "NVIDIA_ASSETS": {
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/MuJoCo/disabled.usda": "3a743a797752c3c6d8aade4c22927f6ed792f937373ee1e1a0f480ee031bc3b2",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/MuJoCo/enabled.usda": "165043dc55958cbcbdd531c79d74e8fd0597caee24fe4adfb2a5fbf3cff8297f",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/Newton/disabled.usda": "3a743a797752c3c6d8aade4c22927f6ed792f937373ee1e1a0f480ee031bc3b2",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/Newton/enabled.usda": "9632a61ca9de5f51923c8e441242afaaaf6f50b7f674c0c390f981096c0fd40f",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/PhysX/disabled.usda": "3a743a797752c3c6d8aade4c22927f6ed792f937373ee1e1a0f480ee031bc3b2",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/PhysX/enabled.usda": "e1ebf757d8e960e6e769f8eae7c1b8cd7cb848e4ef39a17df166469f240efd50",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/Physics/physics.usda": "1edb381645c56385793d2b27c55d72ef2e55696fd55c3c66bc04df79bc04aa62",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/base.usda": "2080822087e4577938917ed33bbb465909458afcb326694289ffdb3789872cd8",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/geometries.usd": "17bf7ab5592491fd367494ea4b273295ee0c6cd27c6ff9e6ef75da546d665588",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/instances.usda": "4a5233e04429cc324436ecc2dbd65c61ea7f4502b6c4b7e77d0e46b650697ed3",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/instances_mujoco.usda": "cabab580cf2cea28a07c14bd18500c7ba1e2e5b59425f9893fea87b5d8dfc12e",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/instances_newton.usda": "2d4619ec381b98627ff9bc481f24a0b59aaa9e12aae688fc33e2df3f5903a817",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/instances_physx.usda": "2c20fc61e74e00b2a3e8fb9a9fee1f9c669fa1ff551f38d5468aaad3a3b64063",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/payloads/materials.usda": "72ff231571ebc45c3911377851ce4e00ca04b42e09983ee97396b3b027b229ab",
+      "Assets/Isaac/6.2/Isaac/SimReady/Residential/Kitchen/Food/Vegetables/Food_Produce_SweetPotato_E01/sm_food_produce_sweetPotato_e01_01.usd": "4c427df659775717e44737040875c90488c82fa3b8799f82b4148029324d7547"
+    },
+    "X5_ROBOT_DIR": {
+      "ARX.usd": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63",
+      "X5A.urdf": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423"
+    }
+  }
+}

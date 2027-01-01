@@ -1,0 +1,42 @@
+{
+  "state_action_slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    16,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    56
+  ],
+  "tensor_counts": {
+    "action_proprio_encoder": 3,
+    "mot": 1654,
+    "proprio_encoder": 3,
+    "understanding": 0
+  },
+  "stats_sha256": "5e1ebd20f92c3e11e8611901814868571032528213beb82b80a4c0af590c2910",
+  "xpl": {
+    "model.py": "51ec88c6b44226e6bcbb53b307c78a58cf0a9174982e8fcdbc74df85846c1ab6",
+    "_adapter_base.py": "4e698b5210b639d81d3d838a3006c44225792c53b4d65b436c4ff0d40c3aa05d",
+    "deploy.py": "f4de729e81236aec55ed2ef62d1fdb980b7a5c2776d0f65313de991095a82605",
+    "deploy.yml": "4ffd9e525e48130fcd597a94d2dcf613adb10e5de4afbba66b89707d014a258e",
+    "config/eval_model.yaml": "2771fc3c545044d769dfad81effa8257eeda58eb0ec761072270f00a30e9471a",
+    "wam_runtime/src/wam/model/backbones/wan22/helpers/loader.py": "a351770e006ad5183dd6f73036eadde14de75473bdf008bd284742f2d5dd1bde"
+  },
+  "simulator": {
+    "src/eval_client/main.py": "23a5580488c1286865b458108ec97fc917732993da8bbbf4b213c0e8acd5a733",
+    "src/eval_client/eval_env.py": "d60eb3529d0417879e01147832e02d5252a63c57f8177317b8d80976c490f3af",
+    "env/seed_manager/seed_manager.py": "b95baef695d5e03441ef6ce83c35ae7dc639b71abf7e6fac6283a2feea40ee5a",
+    "task/RoboDojo/tasks/stack_bowls_random.py": "98e54a5ab35bf3816ee71c3a895458f2232b7801cccf20bd3632f65826bbd8f4",
+    "env/reward_manager/func_parser.py": "6bc6f99c067b1ecab668071937745e0ef7b76be0afcb1ba4ee50f25ca3ab510e",
+    "env/reward_manager/reward_manager.py": "ab7376b905bef9f9a9b556b22f9081827a7480d8eb21ad4597a358912007f6ba"
+  },
+  "initial_seeds_sha256": "aef9f8e849060fe2485c1e8d6cb03fc7a06f10fbf6e82775751215346278e038"
+}

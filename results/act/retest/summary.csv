@@ -1,0 +1,9 @@
+split,seed,pairs,repeat,omni100,omni100_only,repeat_only,both_pass,both_fail,identical_initial_rgb,max_initial_error
+test,8121,80,0,6,6,0,0,74,0,0.0
+test,8123,80,1,6,5,0,1,74,0,0.0
+test,8125,80,0,1,1,0,0,79,0,0.0
+test,all,240,1,13,12,0,1,227,0,0.0
+supplement,8121,31,2,8,6,0,2,23,0,0.0
+supplement,8123,31,2,3,3,2,0,26,0,0.0
+supplement,8125,31,1,7,6,0,1,24,0,0.0
+supplement,all,93,5,18,15,2,3,73,0,0.0

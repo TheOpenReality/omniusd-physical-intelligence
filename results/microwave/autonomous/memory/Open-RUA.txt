@@ -1,0 +1,13 @@
+Two of three practices succeeded. The first registered every event through startup but failed placement_speed despite looking centered. Prioritize gentle touchdown.
+
+All three ovens had the same bottom hinge, horizontal bar, and six keys. Identify hinge, controls, and tray visually on a new appliance. Coordinates below are practice examples in metres. Adjust for geometry. Tuples give x,y,z,pitch in degrees. Roll zero, left yaw -90, right yaw zero. Check actual arrivals and images after each move.
+
+Opening: closed left tips dragged the top lip outward under downward pressure. At x=-.117 use (y,z,pitch) (-.185,.338,39), (-.183,.298,39), (-.266,.283,27), (-.351,.212,32), (-.395,.091,34). Contact errors of 15–27 mm were normal while the door followed. Reversing inward early shut it. Keep right high until flat. Once trapped under the swinging edge, I relieved left pressure and slid right backward along the table. Park left (-.188,-.34,.354,38).
+
+At right pitch 30 the wrist camera looked vertically down. Estimate potato center from its midpoint pixel (u,v) using camera translation (X,Y,Z) and d=(Z-.025)/397. Aim x=X+(u-320)d, y=Y-(v-240)d. Open .75, grasp across the narrow dimension around 7 mm forward (+y) of center, z=.019, pitch 57, grip .29, jaw_steps 9, hold_steps 5. Slides stayed near 26 mm each. Lift to .159 before crossing.
+
+Carry with grip .29 to (-.05,-.24,.15,67), then inside (-.05,-.022,.12,71) over 55 steps. Approach tray center (-.05,.012,.102,62) over 48 steps, hold 10. Actual z was .098. Ease onto support at z=.096 pitch 64, grip .565, move_steps 24, jaw_steps 34, hold_steps 25. Without moving, open .69 over 55 steps, hold 20, then fully open. Withdraw toward y=-.274,z=.149,pitch 77. Verify stationary food.
+
+Closing: closed right hand at x=-.067 slipped beneath free edge then lifted along (y,z,pitch) (-.496,.096,54), (-.472,.021,72), (-.426,.017,82), (-.412,.12,78), (-.343,.214,76), (-.24,.268,82), (-.184,.287,86). Retract and verify flush.
+
+Read labels by wrist. Closed right tips pressed TIME + (.182,-.179,.198,89), retracted to y=-.254 before lowering, then pressed START (.182,-.178,.12,90). Hold 4–5 steps each and withdraw. Both registered even though display stayed 12:00. Check button depression and return.

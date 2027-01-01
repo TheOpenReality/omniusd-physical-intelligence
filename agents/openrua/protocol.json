@@ -1,0 +1,14 @@
+{
+  "framework": "Open-RUA",
+  "task": "microwave",
+  "conditions": [
+    "direct",
+    "rehearsal"
+  ],
+  "evidence": "Figure 8 paired trials and per-tick scoring data",
+  "reconstruction": "autonomous-v4",
+  "practice_model": "M4",
+  "practice_episodes": 3,
+  "evaluation_episodes": 18,
+  "memory": "One self-authored note from the same framework"
+}

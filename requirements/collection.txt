@@ -1,0 +1,20 @@
+-r data.txt
+lerobot==0.4.4
+torch==2.7.0
+torchvision==0.22.0
+torchaudio==2.7.0
+torchcodec==0.3.0
+imageio-ffmpeg==0.8.2
+mujoco==3.3.7
+msgpack==1.2.4
+msgpack-numpy==0.4.8
+h5py==3.16.0
+omegaconf==2.4.0
+transforms3d==0.4.2
+trimesh==5.2.5
+opencv-python-headless==4.12.0.88
+Pillow==13.0.0
+websockets==15.0.1
+scipy==1.15.3
+safetensors
+PyYAML

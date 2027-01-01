@@ -1,0 +1,142 @@
+{
+  "inputs_sha256": {
+    "inventory.csv": "dcae6cea3ae893b7b1ea3108402cb1ca50aab232dbd96337d534487c7fa038c9",
+    "official.csv": "3b0a6a572ee851f728c07a4e585f3f0b33831f0daf888e9898b84027a19920a8"
+  },
+  "sources_sha256": {
+    "policy_evidence_20261221/robodojo/analysis/inputs/inventory.csv": "4d17fed724c35140b2dc9366ec9490780d2dff4135940828ee6f24e94b448a77",
+    "policy_evidence_20261221/robodojo/analysis/inputs/official.csv": "556bd81f3857a59793e9198dd7808cbdb9f2c50d4472c2b80ced0412ccaf8575",
+    "policy_evidence_20261221/robodojo/analysis/windows_by_seed.csv": "a0ad129149240c08d3f6a7d4759db831273dbcba3c57b13b0e0cce6d8b6056d1",
+    "pi05_check/dojo_common/plan.json": "615d289a6cfcedecbeafc8e8a091490fc5a48b5c330b381e46f1dd1678fa4544",
+    "pi05_check/dec22/data/selected.jsonl": "0988e291af573c7b7bd36687c85a435c08aba14c6ff47a27182292083bd99e48"
+  },
+  "runs": {
+    "official_s8121": {
+      "order_sha256": "f6dae439699c7a91eeec0f7c07b95aefa73101d7fe8a89787fd588b7da3f38af",
+      "checkpoint_sha256": "12b677ad9cf2fdbd7519baa587883295bf42e31ffea48bc85b33a026188d0acd",
+      "pool": 0,
+      "percent": 0
+    },
+    "scale1400_s8121": {
+      "order_sha256": "76d444748a8770e644ad283e86a814bcbcb012fd691e7e44ed27992c9855338b",
+      "checkpoint_sha256": "2fd306bcc243027b6d30e848d8e19666852fa15ae157522f30ae1374e8fca8e3",
+      "pool": 1400,
+      "percent": 50
+    },
+    "mixed5340_s8121": {
+      "order_sha256": "a7497b89a5b2ea3f5d963c8d5f2c07cbf6588092817f05dd56a2c9cb927b863b",
+      "checkpoint_sha256": "7f688c45d853e2d1f1661c65380365c7c70c367b52df23c32f9eb3e8bf2c6e83",
+      "pool": 5340,
+      "percent": 50
+    },
+    "scale10k_s8121": {
+      "order_sha256": "dff6aedb93fee0f871e675dbe19dadc413f56987dd6527f6f575b8282258fe82",
+      "checkpoint_sha256": "a474edfe64237a3071c0ff908c26a01611630040b27fe1f328d3c203680b40d3",
+      "pool": 10000,
+      "percent": 50
+    },
+    "ratio25_s8121": {
+      "order_sha256": "cc8c77d3ef8de775c552a204bfe8d23799ea917711f118ec20b223021c359b3c",
+      "checkpoint_sha256": "e714dd0eb82f70c0835f978cd22533879496aa275e7193386e1d208840deb224",
+      "pool": 5340,
+      "percent": 25
+    },
+    "ratio75_s8121": {
+      "order_sha256": "7e82b398fab913c5f9448547663069f13422a169f7b7884f7aba2fa98dfafc1b",
+      "checkpoint_sha256": "5cc8f7c871edbbaabc0f3dec19fa99ac9a0c69e972c583d0e8d849a401f078c0",
+      "pool": 5340,
+      "percent": 75
+    },
+    "ratio100_s8121": {
+      "order_sha256": "50c61337fdd5ff81a8494e9be1417a16bcceda63e89eb9a4dd06fa0701afdb99",
+      "checkpoint_sha256": "865d1b315ed95c500dccf3035f603d6f213ded1840c854c457c69a3e62705fba",
+      "pool": 5340,
+      "percent": 100
+    },
+    "official_s8123": {
+      "order_sha256": "2eafeb6d95eb4e8c1487d977aa2b2f084d8d705b0b48a4cce7146df992901014",
+      "checkpoint_sha256": "2fbeacd529c51ede70cae0dfc17d91328a3f0ee847b7a81ae144ca44b8b1e2bf",
+      "pool": 0,
+      "percent": 0
+    },
+    "scale1400_s8123": {
+      "order_sha256": "a471f13d2b4b46e950a046298f6701cab41df756190dd52e90f86d6111182a94",
+      "checkpoint_sha256": "a221c6b0fc0c7ace24decca4f92d2463067191e0bb4c68fff2afadfbb8f31f2d",
+      "pool": 1400,
+      "percent": 50
+    },
+    "mixed5340_s8123": {
+      "order_sha256": "75f67b8fce1d95ee916e6ec2994c82a601e82150f257bb1eb17f5b0dcf5009b6",
+      "checkpoint_sha256": "bf593f3d246c44e70c13d601ff08e38868985523d54d7a45f3ad0a6d5166e598",
+      "pool": 5340,
+      "percent": 50
+    },
+    "scale10k_s8123": {
+      "order_sha256": "d035a480a658e0aea9274b2064f21286e4b80c3943e2f212326dde30f65f294e",
+      "checkpoint_sha256": "fa79df8543a3dff609daede5cdf70b02b7553ab781ab1492971ecce4a84d66e4",
+      "pool": 10000,
+      "percent": 50
+    },
+    "ratio25_s8123": {
+      "order_sha256": "0aa5543e17c1359ef35b787084d69840bffc3c4d2189ad6310cb98626ac3c748",
+      "checkpoint_sha256": "36a0bf27638b1e8c5f385b283957c8889fcabdcf5be21ad376d2046ae8f63669",
+      "pool": 5340,
+      "percent": 25
+    },
+    "ratio75_s8123": {
+      "order_sha256": "08b4b697092ae46bcd8b8ad4b85c29f9e37d849af81f7c29e5534ddb9da5bfb3",
+      "checkpoint_sha256": "773053b6cb0414c27cf407de8c10f0df8b9fbeb9f19628f04442c510f28ead64",
+      "pool": 5340,
+      "percent": 75
+    },
+    "ratio100_s8123": {
+      "order_sha256": "3b5d924cec2035aac87e3ff5fab5456a2dcc97704e6cb2e2620cd16efec0bbee",
+      "checkpoint_sha256": "9fbe40fe9c50b1079fdb0edc7c0cfac32b81e11636d3efe0b797345e24499b71",
+      "pool": 5340,
+      "percent": 100
+    },
+    "official_s8125": {
+      "order_sha256": "dd2f6b68c48596d9a3b80d9748ee6340bc19e0463b070812fc72ab65aed98272",
+      "checkpoint_sha256": "45f5ba673298c8923e82e55a634a9380d703f8ec49d304e1c13abbe8aea17a19",
+      "pool": 0,
+      "percent": 0
+    },
+    "scale1400_s8125": {
+      "order_sha256": "c765ab73a4a4d8f901115aceacbfe932b2776278d880a12fdac3fa9443d3f85d",
+      "checkpoint_sha256": "bdb0a6544b4037f9e920f095e619a48f449a182dd06ede47e28db5d14d1cc498",
+      "pool": 1400,
+      "percent": 50
+    },
+    "mixed5340_s8125": {
+      "order_sha256": "db10956bf6510d9d51cb78f6ab2941d65653fe87d0af190aca2138826b93b800",
+      "checkpoint_sha256": "380b672d9864587771c27cc69039eb09188bb268dd0c460f4fda6babfb7a0fcb",
+      "pool": 5340,
+      "percent": 50
+    },
+    "scale10k_s8125": {
+      "order_sha256": "8a6aa3992c54016c0ca2d6a13015de38da98bc08cb785a0ad2a8fe1e1d5f726f",
+      "checkpoint_sha256": "ef7e57c6c45d99e815305b3e199b5b08bce4e9abdb053c6763fe71f664140d6f",
+      "pool": 10000,
+      "percent": 50
+    },
+    "ratio25_s8125": {
+      "order_sha256": "fbb3457d904052d813665a9014eb9dd72db6c48fef0c3fc33483504bfafd7e44",
+      "checkpoint_sha256": "59b03c6fac4e486f10146a39fa1f82fcda58b90ad79845ef499ec1739e39481f",
+      "pool": 5340,
+      "percent": 25
+    },
+    "ratio75_s8125": {
+      "order_sha256": "fec73dc538540ed7749c6dc523b97052bf4ade8b714776fa6e8bf92270cd072b",
+      "checkpoint_sha256": "dcc99eaf142b51febe10318e2ded1a24b930e4689da72ad285f624935d98d08c",
+      "pool": 5340,
+      "percent": 75
+    },
+    "ratio100_s8125": {
+      "order_sha256": "f4c91a02293b9f45ba88f73ff4d21c309a796592d514c585f5fdc2c7654d0d3a",
+      "checkpoint_sha256": "f6053c86729dc7d46a2123f644f4e7e9f1160843f12e229318b8bfb2e1295b5c",
+      "pool": 5340,
+      "percent": 100
+    }
+  },
+  "common_order_sha256": "2e772a7c78bdbc19c65e62b5d4633fcfa60964940061ac7e5d45f3eded1b90d1"
+}

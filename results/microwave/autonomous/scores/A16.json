@@ -1,0 +1,53 @@
+{
+  "protocol": "x5-microwave-rebuild-v1",
+  "start_mode": "button",
+  "thresholds": {
+    "height_min_m": 0.012,
+    "height_max_m": 0.045,
+    "max_speed_m_s": 0.08,
+    "min_lift_m": 0.02,
+    "open_fraction": 0.8,
+    "closed_fraction": 0.05,
+    "radius_m": 0.03,
+    "window_s": 0.25,
+    "step_s": 0.008333333333333333
+  },
+  "success": false,
+  "failures": [
+    "placement_support",
+    "placement_speed"
+  ],
+  "samples": 3697,
+  "events_s": {
+    "opened": 6.125,
+    "grasped": 6.508333333333334,
+    "lifted": 7.108333333333333,
+    "placed": 14.975,
+    "closed": 21.475,
+    "timer_set": 25.608333333333334,
+    "started": 28.658333333333335
+  },
+  "windows": {
+    "placement": {
+      "begin_s": 14.975,
+      "end_s": 15.225,
+      "samples": 31,
+      "max_offset_mm": 8.584940524073748,
+      "min_height_m": 0.024054900006623234,
+      "max_height_m": 0.026478446981538555,
+      "max_speed_m_s": 0.09185384213924408,
+      "released_on_plate": false
+    },
+    "final": {
+      "begin_s": 30.55,
+      "end_s": 30.8,
+      "samples": 31,
+      "max_offset_mm": 3.1316569931676597,
+      "min_height_m": 0.023826113429657805,
+      "max_height_m": 0.023829149416846468,
+      "max_speed_m_s": 0.002537432825192809,
+      "released_on_plate": true
+    }
+  },
+  "housing_contact_ticks": 602
+}

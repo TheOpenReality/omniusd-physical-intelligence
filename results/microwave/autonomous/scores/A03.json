@@ -1,0 +1,41 @@
+{
+  "protocol": "x5-microwave-rebuild-v1",
+  "start_mode": "button",
+  "thresholds": {
+    "height_min_m": 0.012,
+    "height_max_m": 0.045,
+    "max_speed_m_s": 0.08,
+    "min_lift_m": 0.02,
+    "open_fraction": 0.8,
+    "closed_fraction": 0.05,
+    "radius_m": 0.03,
+    "window_s": 0.25,
+    "step_s": 0.008333333333333333
+  },
+  "success": false,
+  "failures": [
+    "door_reopened",
+    "missing_timer_set"
+  ],
+  "samples": 6445,
+  "events_s": {
+    "opened": 8.225,
+    "grasped": 11.775,
+    "lifted": 12.383333333333333,
+    "placed": 24.175,
+    "closed": 38.25833333333333
+  },
+  "windows": {
+    "placement": {
+      "begin_s": 24.175,
+      "end_s": 24.425,
+      "samples": 31,
+      "max_offset_mm": 3.7090138634648913,
+      "min_height_m": 0.023818126895232328,
+      "max_height_m": 0.023887470261780328,
+      "max_speed_m_s": 0.012091351673007011,
+      "released_on_plate": true
+    }
+  },
+  "housing_contact_ticks": 491
+}

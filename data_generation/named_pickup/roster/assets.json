@@ -1,0 +1,937 @@
+[
+  {
+    "asset": "alarm_clock_cube_buttons",
+    "file": "models/b16/Q212758/alarm_clock_cube_buttons/alarm_clock_cube_buttons/content/alarm_clock_cube_buttons.usdc",
+    "sha256": "c1745b051bc6a8991b8c18c92960bea5528346e927bbe1eeeec7cc93f952857f",
+    "rigid_bodies": [
+      "/Clock/Housing",
+      "/Clock/Cover",
+      "/Clock/Selector",
+      "/Clock/SetKey",
+      "/Clock/PlusKey",
+      "/Clock/MinusKey",
+      "/Clock/DoorCatch"
+    ],
+    "physics_sha256": "d0e2f33b5ab503a36b42efda4c32e23476870c118ae9dac93f7a05eb4b03ed7b"
+  },
+  {
+    "asset": "ballpoint_grip",
+    "file": "models/b89/Q160137/ballpoint_grip/ballpoint_grip/content/ballpoint_grip.usdc",
+    "sha256": "79e736bfdb5aa7c935693ed251706b9667c736301816e7adf9222dbe622e89b6",
+    "rigid_bodies": [
+      "/BallpointPen/Barrel",
+      "/BallpointPen/Refill",
+      "/BallpointPen/Button",
+      "/BallpointPen/Rotor"
+    ],
+    "physics_sha256": "1723e73f8a82465e08c7fa48eb2de69153885825d0205f808315375229739d31"
+  },
+  {
+    "asset": "bayonet_slide_lid_coffee_mug",
+    "file": "models/bda/Q117208026/bayonet_slide_lid_coffee_mug/bayonet_slide_lid_coffee_mug/content/bayonet_slide_lid_coffee_mug.usdc",
+    "sha256": "00752c0aa860660f75bc174beb05cfa3c3c3109303e470b3fd32f1cc4dcc8289",
+    "rigid_bodies": [
+      "/CoffeeMug/Cup",
+      "/CoffeeMug/Lid",
+      "/CoffeeMug/Slider"
+    ],
+    "physics_sha256": "e8d4a020ad0d42399bbbf1eccb374ccfe70de4aee49f8669b3ac11fccae3020b"
+  },
+  {
+    "asset": "bench_torch_with_cross_slide_lock",
+    "file": "models/bc8/Q116971208/bench_torch_with_cross_slide_lock/bench_torch_with_cross_slide_lock/content/bench_torch_with_cross_slide_lock.usdc",
+    "sha256": "10d683f31c9a70f83deff7a42c7c22fb8331399df6f22b7407741920ac1c2e79",
+    "rigid_bodies": [
+      "/Asset/Frame",
+      "/Asset/Dial",
+      "/Asset/Key",
+      "/Asset/Slide"
+    ],
+    "physics_sha256": "8a499d58baef6202979289fd9d37aa022ac21a823d9d79ca5ff4f1cc455c22db"
+  },
+  {
+    "asset": "button_lock_folding_carton_knife",
+    "file": "models/beb/Q14635243/button_lock_folding_carton_knife/button_lock_folding_carton_knife/content/button_lock_folding_carton_knife.usdc",
+    "sha256": "13f7a350207a624ab44f07f6afc2c956c0e34583f9fc9165bef568622d692b19",
+    "rigid_bodies": [
+      "/Asset/Handle",
+      "/Asset/Carrier",
+      "/Asset/Plate",
+      "/Asset/Blade",
+      "/Asset/Button",
+      "/Asset/HeelScrew",
+      "/Asset/NoseScrew"
+    ],
+    "physics_sha256": "e01a81211eaebba9f904f11de52112ce4ab90b0d0bf81e869d8fae4106650acc"
+  },
+  {
+    "asset": "card_holder_portrait_acrylic",
+    "file": "models/beb/Q117208299/card_holder_portrait_acrylic/card_holder_portrait_acrylic/content/card_holder_portrait_acrylic.usdc",
+    "sha256": "da4ace9ce149b490784570d53c78fb90da88c38c3517c0460217469ced6d5a67",
+    "rigid_bodies": [
+      "/Asset/Body"
+    ],
+    "physics_sha256": "89e3f712238d7d3430398b82f8aa8908075710ddf5cf43efd9cd8aed113118bd"
+  },
+  {
+    "asset": "chess_piece_knight",
+    "file": "models/b38/Q208440/chess_piece_knight/chess_piece_knight/content/chess_piece_knight.usdc",
+    "sha256": "20889677fd31647e987df9eb622f6e7f7b1a455a9f6fa5feda840efe4e34e697",
+    "rigid_bodies": [
+      "/Asset/Body"
+    ],
+    "physics_sha256": "1a90260eb0d099a2926876c93abce36fae45f74e998c8a5b3a2eeb2d7759dcf8"
+  },
+  {
+    "asset": "claw_hair_clip_flat_spring",
+    "file": "models/b41/Q123944257/claw_hair_clip_flat_spring/claw_hair_clip_flat_spring/content/claw_hair_clip_flat_spring.usdc",
+    "sha256": "05b3a98d38ddab60d81ba098430fea766b72025c646fa76266c7a0b8fb58f74b",
+    "rigid_bodies": [
+      "/HairClaw/FixedJaw",
+      "/HairClaw/MovingJaw"
+    ],
+    "physics_sha256": "f8cbe0e8fa8177f20c911ea35076a9ec07d1458d6948c4bd17ffc6179bf9f333"
+  },
+  {
+    "asset": "cook_timer_dial",
+    "file": "models/b5f/Q116971359/cook_timer_dial/cook_timer_dial/content/cook_timer_dial.usdc",
+    "sha256": "fe3409027558437fc224823cc9a4edee234bcd127a326e18b92357573c725400",
+    "rigid_bodies": [
+      "/Asset/Case",
+      "/Asset/Dial"
+    ],
+    "physics_sha256": "da10250a028c10d7a741c9946b4c493fba37baf9f219e8e31345ad339ec30012"
+  },
+  {
+    "asset": "countertop_toothbrush_holder_with_drip_drawer",
+    "file": "models/bb2/Q12409010/countertop_toothbrush_holder_with_drip_drawer/countertop_toothbrush_holder_with_drip_drawer/content/countertop_toothbrush_holder_with_drip_drawer.usdc",
+    "sha256": "b81c34b225276ff0655635d96de7680173a0846ec2e69dd59a09135465976048",
+    "rigid_bodies": [
+      "/Asset/Housing",
+      "/Asset/Basket",
+      "/Asset/Drawer"
+    ],
+    "physics_sha256": "1efdef4dbabc875718edf8509e6e812da4488d42971b4b78e39c62da0590c08a"
+  },
+  {
+    "asset": "curved_hip_flask",
+    "file": "models/b15/Q18696213/curved_hip_flask/curved_hip_flask/content/curved_hip_flask.usdc",
+    "sha256": "29a27f66bb209378fb883e7c3dedf50464ffd943bf15b3da87d2aa77cdbdff8a",
+    "rigid_bodies": [
+      "/Flask/Vessel",
+      "/Flask/Cap"
+    ],
+    "physics_sha256": "af9395460ece5882951d9066d2f08cbe93242c3644355f5331fd82d5202ea497"
+  },
+  {
+    "asset": "dual_antenna_wireless_video_transmitter",
+    "file": "models/b51/Q116970577/dual_antenna_wireless_video_transmitter/dual_antenna_wireless_video_transmitter/content/dual_antenna_wireless_video_transmitter.usdc",
+    "sha256": "9ca2708f834ec55480a56655262aa035824467aef67d9bcbcb915971ef54d284",
+    "rigid_bodies": [
+      "/Transmitter/Case",
+      "/Transmitter/Battery",
+      "/Transmitter/LeftAntenna",
+      "/Transmitter/RightAntenna",
+      "/Transmitter/Latch",
+      "/Transmitter/Power"
+    ],
+    "physics_sha256": "1b7d6fa47304ac74aeedc3206969ede43436fc0918c74fe3ef4def070207ec34"
+  },
+  {
+    "asset": "dual_bore_bayonet_cup_sharpener",
+    "file": "models/b13/Q193811/dual_bore_bayonet_cup_sharpener/dual_bore_bayonet_cup_sharpener/content/dual_bore_bayonet_cup_sharpener.usdc",
+    "sha256": "ea02186bba38820bc40b340ebfdc1298823bc8190e60fb4ea4f94754bd4b3748",
+    "rigid_bodies": [
+      "/Sharpener/Cup",
+      "/Sharpener/Head",
+      "/Sharpener/Lid"
+    ],
+    "physics_sha256": "1eafe41dd5a4be759c0b44f7f45c7dfa3df68b2fe0ee2e9a0a5f5759c4251a42"
+  },
+  {
+    "asset": "dual_foil_shaver_with_sliding_trimmer",
+    "file": "models/bab/Q17457835/dual_foil_shaver_with_sliding_trimmer/dual_foil_shaver_with_sliding_trimmer/content/dual_foil_shaver_with_sliding_trimmer.usdc",
+    "sha256": "977b77e6a8ac4261c72cc96892d3515220db1a6344614a2dbd53603779530a73",
+    "rigid_bodies": [
+      "/Shaver/Handle",
+      "/Shaver/Cassette",
+      "/Shaver/Trimmer",
+      "/Shaver/Left",
+      "/Shaver/Right",
+      "/Shaver/Power"
+    ],
+    "physics_sha256": "5ee849bd3e0aee883426e68832c5681557c424bec456cb089255885774862fb7"
+  },
+  {
+    "asset": "dual_mic_handheld_voice_recorder",
+    "file": "models/b06/Q116961798/dual_mic_handheld_voice_recorder/dual_mic_handheld_voice_recorder/content/dual_mic_handheld_voice_recorder.usdc",
+    "sha256": "e836756615133e2b143bcc1702abffed355b58d6e54d127cfb20b6b335a02a9c",
+    "rigid_bodies": [
+      "/Recorder/Chassis",
+      "/Recorder/Door",
+      "/Recorder/Volume",
+      "/Recorder/Hold",
+      "/Recorder/Record",
+      "/Recorder/Stop",
+      "/Recorder/Play"
+    ],
+    "physics_sha256": "5154ff927fb0d6e396e78748d91c61b3fe1edbe632e1dbb5939e9ae59a7a1e72"
+  },
+  {
+    "asset": "flashlight_angle_slide",
+    "file": "models/b07/Q235783/flashlight_angle_slide/flashlight_angle_slide/content/flashlight_angle_slide.usdc",
+    "sha256": "3905a2448eb764a02fb13b21dfbced7d3f50e7fc96d3ecdec4d71b2a3846499d",
+    "rigid_bodies": [
+      "/AngleFlashlight/Housing",
+      "/AngleFlashlight/ThumbSlide",
+      "/AngleFlashlight/SpringBall"
+    ],
+    "physics_sha256": "d58e484f79b5a5d99ae33900d354a4b4e788dfecb2dc327395c02f5d3e90ccf4"
+  },
+  {
+    "asset": "flat_slide_switch_flashlight",
+    "file": "models/b07/Q235783/flat_slide_switch_flashlight/flat_slide_switch_flashlight/content/flat_slide_switch_flashlight.usdc",
+    "sha256": "75d312047ea756ea5b28a888b3b8db0df4abf93c4372c114d7965cfd8d88594f",
+    "rigid_bodies": [
+      "/Flashlight/Body",
+      "/Flashlight/CellLeft",
+      "/Flashlight/CellRight",
+      "/Flashlight/Door",
+      "/Flashlight/Switch",
+      "/Flashlight/Latch"
+    ],
+    "physics_sha256": "effc1e90edab4999baa99a9af0c8ddeb464dcea40905bf57fe822d61a2908b46"
+  },
+  {
+    "asset": "flip_cover_pda",
+    "file": "models/bd0/Q162768/flip_cover_pda/flip_cover_pda/content/flip_cover_pda.usdc",
+    "sha256": "ed46abcfd949f5312e9918eb9050962861d208a397d36f22aba35488efa8d965",
+    "rigid_bodies": [
+      "/Organizer/Body",
+      "/Organizer/Cover",
+      "/Organizer/Stylus",
+      "/Organizer/Key0",
+      "/Organizer/Key1",
+      "/Organizer/Key2",
+      "/Organizer/Key3"
+    ],
+    "physics_sha256": "04fc018f1492099013198e19956b9625a5e73566e76997fcefdcab9d4cbfc9f8"
+  },
+  {
+    "asset": "flip_screen_fixed_lens_compact_camera",
+    "file": "models/bb5/Q106646709/flip_screen_fixed_lens_compact_camera/flip_screen_fixed_lens_compact_camera/content/flip_screen_fixed_lens_compact_camera.usdc",
+    "sha256": "6192245704c7a6bc21d0aae56cefaec9383de87ae9800adb4e93508d82fe9df7",
+    "rigid_bodies": [
+      "/Camera/Case",
+      "/Camera/Screen",
+      "/Camera/Door",
+      "/Camera/Dial",
+      "/Camera/Shutter",
+      "/Camera/Power",
+      "/Camera/Play",
+      "/Camera/Menu",
+      "/Camera/Latch",
+      "/Camera/Follower",
+      "/Camera/FocusContact"
+    ],
+    "physics_sha256": "806acad3225af955166f9a8c70484d89415a6daa42b59c0c8dfaba395fece35b"
+  },
+  {
+    "asset": "flip_top_arc_lighter",
+    "file": "models/beb/Q20459/flip_top_arc_lighter/flip_top_arc_lighter/content/flip_top_arc_lighter.usdc",
+    "sha256": "3e05442c6319b4984f31c67e93e8d79d0d9bbfdc6269be7d77567498cdede15c",
+    "rigid_bodies": [
+      "/Lighter/Case",
+      "/Lighter/Lid",
+      "/Lighter/Key"
+    ],
+    "physics_sha256": "48e4de67f437ad18cf4daa708fd4d18ac82858badd9dd22e9c4cbf66a3a88f8d"
+  },
+  {
+    "asset": "fold_back_drop_nose_pin",
+    "file": "models/b60/Q2002016/fold_back_drop_nose_pin/fold_back_drop_nose_pin/content/fold_back_drop_nose_pin.usdc",
+    "sha256": "58d8be8354bc55ab0e11f1ef65b657ff2a6c3775f07b8ba2355068de6aeb76ce",
+    "rigid_bodies": [
+      "/DropNosePin/Pin",
+      "/DropNosePin/Tongue",
+      "/DropNosePin/FoldStop",
+      "/DropNosePin/LockStop"
+    ],
+    "physics_sha256": "e98f706a49bf2544545c0a59a7bec30fc6b2b9deee12ce12c1ac4e77d4c65635"
+  },
+  {
+    "asset": "fold_stand_thermohygrometer",
+    "file": "models/b8a/Q117833354/fold_stand_thermohygrometer/fold_stand_thermohygrometer/content/fold_stand_thermohygrometer.usdc",
+    "sha256": "4eb81e52547859745c2b7cfcef6425de8b06c27732d723efba62d4eea5d9c270",
+    "rigid_bodies": [
+      "/Meter/Case",
+      "/Meter/Stand",
+      "/Meter/Cover",
+      "/Meter/Memory",
+      "/Meter/Unit"
+    ],
+    "physics_sha256": "34f43e7070f2f08b23a1259af0d92c20f1f66a552520e72fbfa41a98d7be1b37"
+  },
+  {
+    "asset": "folding_magnifier_pocket_flip",
+    "file": "models/bc1/Q166849/folding_magnifier_pocket_flip/folding_magnifier_pocket_flip/content/folding_magnifier_pocket_flip.usdc",
+    "sha256": "688e366e96b82bd2d686cf0cbd1faccbdfc40e2206282879a4750020f7c8ed0a",
+    "rigid_bodies": [
+      "/PocketMagnifier/Frame",
+      "/PocketMagnifier/Base",
+      "/PocketMagnifier/Cover"
+    ],
+    "physics_sha256": "6b521773797e508e32bdd0df23c995d9a6aec9c92786a9e680682394db752e38"
+  },
+  {
+    "asset": "garlic_press_offset_fixed",
+    "file": "models/b3a/Q14906/garlic_press_offset_fixed/garlic_press_offset_fixed/content/garlic_press_offset_fixed.usdc",
+    "sha256": "ed7eb6c71a72303194fb008a4aef8cd7d16d51ccd9a08a1b2a5feea66f8b4b24",
+    "rigid_bodies": [
+      "/Asset/PressArm",
+      "/Asset/Housing",
+      "/Asset/Spindle"
+    ],
+    "physics_sha256": "dac22f7cdf558e880d28c12d7dc7ef087b2f2d6719650d558f4a9057bc9d1cb0"
+  },
+  {
+    "asset": "hand_crank_music_box",
+    "file": "models/be2/Q1365218/hand_crank_music_box/hand_crank_music_box/content/hand_crank_music_box.usdc",
+    "sha256": "ed226aa2b38af6cd131e3e05c9e7ac5715a04cdc02913c42ec7b26f14f20fe31",
+    "rigid_bodies": [
+      "/MusicBox/Case",
+      "/MusicBox/Lid",
+      "/MusicBox/Drum",
+      "/MusicBox/Base",
+      "/MusicBox/Crank",
+      "/MusicBox/Grip",
+      "/MusicBox/Liner",
+      "/MusicBox/Collar"
+    ],
+    "physics_sha256": "78b8d7891f0075f552b5b7423d0b6b0ea9e264fe11704c9f0e4c46799cab937b"
+  },
+  {
+    "asset": "handheld_stereo_audio_recorder",
+    "file": "models/b2b/Q107196203/handheld_stereo_audio_recorder/handheld_stereo_audio_recorder/content/handheld_stereo_audio_recorder.usdc",
+    "sha256": "d2d03d51df290a151b005a8dc8c9e05db68f606b4ab82222f7656f6d8ab5943d",
+    "rigid_bodies": [
+      "/Recorder/Chassis",
+      "/Recorder/Cover",
+      "/Recorder/Switch",
+      "/Recorder/Record",
+      "/Recorder/Stop",
+      "/Recorder/Play",
+      "/Recorder/Mark"
+    ],
+    "physics_sha256": "0dc87659ad7ea3bc41538af1c35a14d663773ccc352e08a8a292180b6092f797"
+  },
+  {
+    "asset": "handheld_uv_meter_with_sensor_cap",
+    "file": "models/bf6/Q116971254/handheld_uv_meter_with_sensor_cap/handheld_uv_meter_with_sensor_cap/content/handheld_uv_meter_with_sensor_cap.usdc",
+    "sha256": "b13613f892903fbcc4886c7b69bdba305c57ca2c98f28159e43819a427aa556f",
+    "rigid_bodies": [
+      "/Asset/Body",
+      "/Asset/Door",
+      "/Asset/Cap",
+      "/Asset/Slider",
+      "/Asset/Hold",
+      "/Asset/Peak",
+      "/Asset/Follower"
+    ],
+    "physics_sha256": "ea02c009465cfc3031262b547c106ec0035d4e3f3860f3a10a21bb7f1e60baff"
+  },
+  {
+    "asset": "home_hygrometer_desk",
+    "file": "models/b85/Q183173/home_hygrometer_desk/home_hygrometer_desk/content/home_hygrometer_desk.usdc",
+    "sha256": "bc01aa3029cf4614abce43bfe4fb887cb6022c09b1caee2742d3f98e0ab2d63b",
+    "rigid_bodies": [
+      "/Hygrometer/Housing",
+      "/Hygrometer/Cover"
+    ],
+    "physics_sha256": "6069726b0ae4f7237709fb489ac51fc2d710c518d4768d933da2ac6f5eba9bcb"
+  },
+  {
+    "asset": "kaleidoscope_long",
+    "file": "models/b51/Q180049/kaleidoscope_long/kaleidoscope_long/content/kaleidoscope_long.usdc",
+    "sha256": "544fa14dc5094018bc400bda1813bef39f08725f0fed9c5dbdb0671f80a39c90",
+    "rigid_bodies": [
+      "/Kaleidoscope/Barrel",
+      "/Kaleidoscope/Cell",
+      "/Kaleidoscope/Chip08",
+      "/Kaleidoscope/Chip03",
+      "/Kaleidoscope/Chip04",
+      "/Kaleidoscope/Chip02",
+      "/Kaleidoscope/Chip01",
+      "/Kaleidoscope/Chip09",
+      "/Kaleidoscope/Chip06",
+      "/Kaleidoscope/Chip05",
+      "/Kaleidoscope/Chip07"
+    ],
+    "physics_sha256": "ca6ebacc5d35e39db6b7c1f1859e2cbb37e236977ede507fd169071d5a4e396f"
+  },
+  {
+    "asset": "lash_curler_corner_loops",
+    "file": "models/b42/Q1538114/lash_curler_corner_loops/lash_curler_corner_loops/content/lash_curler_corner_loops.usdc",
+    "sha256": "68010f5b99d81c78f2e841d92f60081da86ece361208cff1c0dd0c44eb2ecdb5",
+    "rigid_bodies": [
+      "/LashCurler/Frame",
+      "/LashCurler/Lever",
+      "/LashCurler/Carriage",
+      "/LashCurler/ConnectingLink"
+    ],
+    "physics_sha256": "d5aad73d7a2018a947db40091a42a40bb22607d82f8002bd964b10c84bba9e01"
+  },
+  {
+    "asset": "lint_roller_pocket",
+    "file": "models/b77/Q1392759/lint_roller_pocket/lint_roller_pocket/content/lint_roller_pocket.usdc",
+    "sha256": "8d106e030237ca32448d668a845b3a400947eecf3e87198864b8b52dabcde84b",
+    "rigid_bodies": [
+      "/LintRoller/Handle",
+      "/LintRoller/Refill",
+      "/LintRoller/Cover",
+      "/LintRoller/Detent"
+    ],
+    "physics_sha256": "8b6a2f3b40873c509ce81f2d3d16d9690df22e620da20f4e1922212db32b3100"
+  },
+  {
+    "asset": "magnetic_drawer_toothbrush_case",
+    "file": "models/be7/Q117207527/magnetic_drawer_toothbrush_case/magnetic_drawer_toothbrush_case/content/magnetic_drawer_toothbrush_case.usdc",
+    "sha256": "9e00c1f419ed558bf3ba475a274e68d8316d6328cdb38ff0478855f65d7d1bf0",
+    "rigid_bodies": [
+      "/Asset/Sleeve",
+      "/Asset/Drawer"
+    ],
+    "physics_sha256": "4d4053111b84af0ef8e1dc8a51df801bab9dbe3f4e3639a3f8196cdab1624daa"
+  },
+  {
+    "asset": "pen_cup_round_ceramic",
+    "file": "models/b2a/Q136713514/pen_cup_round_ceramic/pen_cup_round_ceramic/content/pen_cup_round_ceramic.usdc",
+    "sha256": "fb971db596afd9ddb39edd8eb7e13188f574df2943b4447252e80dd30e9b971f",
+    "rigid_bodies": [
+      "/PenCup/Body"
+    ],
+    "physics_sha256": "e6524d7a037a5e7fa2dfd13b9292923cb178f29416cb617bfea76d8b0f10d729"
+  },
+  {
+    "asset": "pizza_wheel_handle",
+    "file": "models/bdb/Q1546715/pizza_wheel_handle/pizza_wheel_handle/content/pizza_wheel_handle.usdc",
+    "sha256": "e29b38718bfaaf4f58220e61e4cfc50f7f96b6e815c228fce1b85270c9f7a48d",
+    "rigid_bodies": [
+      "/PizzaWheel/Handle",
+      "/PizzaWheel/Wheel"
+    ],
+    "physics_sha256": "c771df6b5f784bbfe5ce0aa7846c674d9c640f579d949e6f45e819276a8be4f9"
+  },
+  {
+    "asset": "portable_dual_band_radio",
+    "file": "models/bcf/Q11078863/portable_dual_band_radio/portable_dual_band_radio/content/portable_dual_band_radio.usdc",
+    "sha256": "ba67ef9f3c9701425fbd65400c037940647a83d2330db2c878880d1dc7abbcf3",
+    "rigid_bodies": [
+      "/Radio/Case",
+      "/Radio/Outer",
+      "/Radio/Cell0",
+      "/Radio/Cell1",
+      "/Radio/Tip",
+      "/Radio/Middle",
+      "/Radio/Tuning",
+      "/Radio/Cover",
+      "/Radio/Volume",
+      "/Radio/Lock",
+      "/Radio/Selector",
+      "/Radio/Detent"
+    ],
+    "physics_sha256": "62af545bab9bb7adad2334fdf4aa83b2286f1ab1f750369053a79bc4e3eb69ef"
+  },
+  {
+    "asset": "portrait_slider_camera_phone",
+    "file": "models/b84/Q210820/portrait_slider_camera_phone/portrait_slider_camera_phone/content/portrait_slider_camera_phone.usdc",
+    "sha256": "59552acd774d9b7b6ef73eb88c850af9de5bfc1f8cec3db7a755187810ffa4fd",
+    "rigid_bodies": [
+      "/Phone/Base",
+      "/Phone/Screen",
+      "/Phone/Cover",
+      "/Phone/Key1",
+      "/Phone/Key2",
+      "/Phone/Key3",
+      "/Phone/Key4",
+      "/Phone/Key5",
+      "/Phone/Key6",
+      "/Phone/Key7",
+      "/Phone/Key8",
+      "/Phone/Key9",
+      "/Phone/KeyStar",
+      "/Phone/Key0",
+      "/Phone/KeyHash",
+      "/Phone/KeyOK",
+      "/Phone/KeyLeft",
+      "/Phone/KeyRight",
+      "/Phone/KeyUp",
+      "/Phone/KeyDown",
+      "/Phone/KeyAnswer",
+      "/Phone/KeyEnd"
+    ],
+    "physics_sha256": "c116c4e25ef4bdbaa7463568480c2775c64d959451790d399c0d98aa55e04f9e"
+  },
+  {
+    "asset": "push_plate_self_cleaning_hairbrush",
+    "file": "models/b02/Q107196930/push_plate_self_cleaning_hairbrush/push_plate_self_cleaning_hairbrush/content/push_plate_self_cleaning_hairbrush.usdc",
+    "sha256": "18ab66536630476a089c3804dcecb065b1d4702d965ac9b2ba50e7960571a22e",
+    "rigid_bodies": [
+      "/Hairbrush/Brush",
+      "/Hairbrush/Slider"
+    ],
+    "physics_sha256": "de4559e29b5cf26d113fd7b7563a238453e17448c7826d597cd63fe533dba61c"
+  },
+  {
+    "asset": "push_turn_bayonet_medicine_bottle",
+    "file": "models/b94/Q111490452/push_turn_bayonet_medicine_bottle/push_turn_bayonet_medicine_bottle/content/push_turn_bayonet_medicine_bottle.usdc",
+    "sha256": "c3189265f9da53636c6d8b7b906e58588fdd0837fdec2c0023e3c6b827d82ae4",
+    "rigid_bodies": [
+      "/MedicineBottle/Bottle",
+      "/MedicineBottle/Cap"
+    ],
+    "physics_sha256": "a72e20152e437da124d0ba207ee7c2743238336bdc2535563f351359eb2d0031"
+  },
+  {
+    "asset": "recessed_kickstand_phone_case",
+    "file": "models/b1d/Q10587165/recessed_kickstand_phone_case/recessed_kickstand_phone_case/content/recessed_kickstand_phone_case.usdc",
+    "sha256": "957b274b5d19891f268f42563b2fbd03cb4e0bf994b6172c01de1d633bb52fb1",
+    "rigid_bodies": [
+      "/PhoneCase/Shell",
+      "/PhoneCase/Stand"
+    ],
+    "physics_sha256": "374aaa71294751bda1b0bb8f44110ef2abcb91239a48b74b80eed21b056a2219"
+  },
+  {
+    "asset": "remote_media_flat",
+    "file": "models/b03/Q185091/remote_media_flat/remote_media_flat/content/remote_media_flat.usdc",
+    "sha256": "03abeadd0caa4fe2bd535653f19b557945d37ba7bdd799eb18e02cee39e4b87b",
+    "rigid_bodies": [
+      "/Remote/Case",
+      "/Remote/Power",
+      "/Remote/Mute",
+      "/Remote/VolumeDown",
+      "/Remote/VolumeUp",
+      "/Remote/Previous",
+      "/Remote/Next",
+      "/Remote/PlayPause",
+      "/Remote/Input"
+    ],
+    "physics_sha256": "ca7583ab5415e135b84fc988ea6fa064180608cda493c3ef2a0b6436c629357c"
+  },
+  {
+    "asset": "rocker_chess_timer",
+    "file": "models/b19/Q117209113/rocker_chess_timer/rocker_chess_timer/content/rocker_chess_timer.usdc",
+    "sha256": "df2afbaa8875a9f39bcf7f0827ab704877036c504475de294551e9783bcb5777",
+    "rigid_bodies": [
+      "/Asset/Case",
+      "/Asset/Rocker",
+      "/Asset/Axle",
+      "/Asset/Cover",
+      "/Asset/LeftPost",
+      "/Asset/RightPost",
+      "/Asset/Minus",
+      "/Asset/Play",
+      "/Asset/Plus"
+    ],
+    "physics_sha256": "4e2e02652293c1a87106da2469d6e8e8aaf7b9102b27ad1c77bb6b29013fc965"
+  },
+  {
+    "asset": "rugged_keypad_data_terminal",
+    "file": "models/bf2/Q139986418/rugged_keypad_data_terminal/rugged_keypad_data_terminal/content/rugged_keypad_data_terminal.usdc",
+    "sha256": "9a9e6c6b9314beb77e15d3804ee56ff28af9dcc76a2087eaa20c635d51206b9c",
+    "rigid_bodies": [
+      "/Terminal/Case",
+      "/Terminal/Battery",
+      "/Terminal/Scan",
+      "/Terminal/Key1",
+      "/Terminal/Key2",
+      "/Terminal/Key3",
+      "/Terminal/Esc",
+      "/Terminal/Key4",
+      "/Terminal/Key5",
+      "/Terminal/Key6",
+      "/Terminal/Up",
+      "/Terminal/Key7",
+      "/Terminal/Key8",
+      "/Terminal/Key9",
+      "/Terminal/Down",
+      "/Terminal/Fn",
+      "/Terminal/Key0",
+      "/Terminal/Del",
+      "/Terminal/Enter",
+      "/Terminal/Latch"
+    ],
+    "physics_sha256": "f560bf7292f2e1445a96f5cbf65618356cd086c9df86d0b6a01a81d160250f1c"
+  },
+  {
+    "asset": "rugged_phone_with_slide_lock_battery_cover",
+    "file": "models/b75/Q22645/rugged_phone_with_slide_lock_battery_cover/rugged_phone_with_slide_lock_battery_cover/content/rugged_phone_with_slide_lock_battery_cover.usdc",
+    "sha256": "8f71cfe5e09e8af61d322bb0b3ab357c562b3f947d3eab8d935b1da63baf1aa9",
+    "rigid_bodies": [
+      "/Phone/Frame",
+      "/Phone/Battery",
+      "/Phone/Cover",
+      "/Phone/Latch",
+      "/Phone/Power",
+      "/Phone/Lower",
+      "/Phone/Raise"
+    ],
+    "physics_sha256": "802f1d0322f9c0b5cad310d406579a06d0b0ffd2626000dd8086bded1e1958c2"
+  },
+  {
+    "asset": "screwdriver_cross_barrel",
+    "file": "models/b2f/Q161071/screwdriver_cross_barrel/screwdriver_cross_barrel/content/screwdriver_cross_barrel.usdc",
+    "sha256": "5ce9811b3878a4bb5da5644169b2b6cf0423891d632924449c5d26ccba95db8c",
+    "rigid_bodies": [
+      "/Screwdriver/Body"
+    ],
+    "physics_sha256": "ff77273fc5a41ab9a708e27b57c3dd1ac25bb684cca5e9fc218a32810f86ab94"
+  },
+  {
+    "asset": "set_screw_pointer_control_knob",
+    "file": "models/bea/Q16061674/set_screw_pointer_control_knob/set_screw_pointer_control_knob/content/set_screw_pointer_control_knob.usdc",
+    "sha256": "bdcf5a8a89736aa9c1ab06e05dc0b89c8e98eb08297d95e3c8e01eec8013274c",
+    "rigid_bodies": [
+      "/ControlKnob/Knob",
+      "/ControlKnob/Screw",
+      "/ControlKnob/Point"
+    ],
+    "physics_sha256": "2222a297b7bca63389b84da3ca0cfc60cd02ee30e7b07176e75a1f2dc8826288"
+  },
+  {
+    "asset": "sharpener_can",
+    "file": "models/b13/Q193811/sharpener_can/sharpener_can/content/sharpener_can.usdc",
+    "sha256": "7fe085e89ac5adfc95b7eb39c4d84c164a4c779e5d90c88a73693e9f0c6c6fc3",
+    "rigid_bodies": [
+      "/SharpenerCan/Can",
+      "/SharpenerCan/Lid"
+    ],
+    "physics_sha256": "a6e069f5ac3c0b933eb9a4534c0bf6560059df8ede8e1ee4376559c1fd41cc4c"
+  },
+  {
+    "asset": "side_hinged_refillable_correction_tape",
+    "file": "models/ba9/Q1863081/side_hinged_refillable_correction_tape/side_hinged_refillable_correction_tape/content/side_hinged_refillable_correction_tape.usdc",
+    "sha256": "56504a98d09389ecf344d7e5905d1bd9b083b6adaae7bef5cc08bfdfb77dcfd8",
+    "rigid_bodies": [
+      "/CorrectionTape/Case",
+      "/CorrectionTape/Refill",
+      "/CorrectionTape/Lid",
+      "/CorrectionTape/Supply",
+      "/CorrectionTape/Latch",
+      "/CorrectionTape/Takeup",
+      "/CorrectionTape/Pinion",
+      "/CorrectionTape/Idler"
+    ],
+    "physics_sha256": "5b44508df545297046ab09b750b73f7da8bcb3da8c225286b3c71e7a1fc4eaed"
+  },
+  {
+    "asset": "side_latch_action_camera",
+    "file": "models/b34/Q13428276/side_latch_action_camera/side_latch_action_camera/content/side_latch_action_camera.usdc",
+    "sha256": "dc83ba4b163471960bfabc11ccb22a76827a07196d45ff041b5c2bce28005405",
+    "rigid_bodies": [
+      "/Camera/Case",
+      "/Camera/Battery",
+      "/Camera/Door",
+      "/Camera/Latch",
+      "/Camera/Shutter",
+      "/Camera/Power",
+      "/Camera/Ball"
+    ],
+    "physics_sha256": "4db71d35a89f1635cfa0c1853860343051d0d5a4b07cfcb408cd2d461cb75709"
+  },
+  {
+    "asset": "side_latch_concealed_blade_utility_knife",
+    "file": "models/b16/Q116971286/side_latch_concealed_blade_utility_knife/side_latch_concealed_blade_utility_knife/content/side_latch_concealed_blade_utility_knife.usdc",
+    "sha256": "cf026b296e4b6a6711633285b097728f79f233248bb8eeb15c236752f5d1d58a",
+    "rigid_bodies": [
+      "/Asset/Handle",
+      "/Asset/Head",
+      "/Asset/Slider"
+    ],
+    "physics_sha256": "7ccd5989bcdbd3eb47e0e24d6c8db5c48ec501b613bd0d355678ac56e43ef3ae"
+  },
+  {
+    "asset": "slide_back_prepaid_feature_phone",
+    "file": "models/b2d/Q116961837/slide_back_prepaid_feature_phone/slide_back_prepaid_feature_phone/content/slide_back_prepaid_feature_phone.usdc",
+    "sha256": "8f16ec3feca99619893c69ab3bc3df6bc5daa5a1a92a4646da0cd94066c4281e",
+    "rigid_bodies": [
+      "/Handset/Case",
+      "/Handset/Battery",
+      "/Handset/Cover",
+      "/Handset/Release",
+      "/Handset/Key1",
+      "/Handset/Key2",
+      "/Handset/Key3",
+      "/Handset/Key4",
+      "/Handset/Key5",
+      "/Handset/Key6",
+      "/Handset/Key7",
+      "/Handset/Key8",
+      "/Handset/Key9",
+      "/Handset/KeyStar",
+      "/Handset/Key0",
+      "/Handset/KeyHash",
+      "/Handset/KeySoftLeft",
+      "/Handset/KeySoftRight",
+      "/Handset/KeyAnswer",
+      "/Handset/KeyEnd",
+      "/Handset/KeyUp",
+      "/Handset/KeyOK",
+      "/Handset/KeyDown"
+    ],
+    "physics_sha256": "d99eddf6f6c0c6329f30c650bf5269b4e1bf6adb3e5d7c86b8c1ba9780f062f1"
+  },
+  {
+    "asset": "slide_cover_infrared_remote",
+    "file": "models/b03/Q185091/slide_cover_infrared_remote/slide_cover_infrared_remote/content/slide_cover_infrared_remote.usdc",
+    "sha256": "8d6f551add9314f22d3d88d54c049c18a58a00a4b6497261cc95f6cf0f990bcb",
+    "rigid_bodies": [
+      "/Remote/Case",
+      "/Remote/Cover",
+      "/Remote/Key00",
+      "/Remote/Key01",
+      "/Remote/Key02",
+      "/Remote/Key03",
+      "/Remote/Key04",
+      "/Remote/Key05",
+      "/Remote/Key06",
+      "/Remote/Key07",
+      "/Remote/Key08",
+      "/Remote/Key09",
+      "/Remote/Key10",
+      "/Remote/Key11",
+      "/Remote/Key12",
+      "/Remote/Key13",
+      "/Remote/Key14",
+      "/Remote/Key15",
+      "/Remote/Key16",
+      "/Remote/Key17",
+      "/Remote/Key18",
+      "/Remote/Key19",
+      "/Remote/Key20"
+    ],
+    "physics_sha256": "415d10ca14af01d712ac28e9e1ddb7847a89d7ee417ae81ffff60962fdb5074d"
+  },
+  {
+    "asset": "slide_latch_hardshell_wallet",
+    "file": "models/b9c/Q131740/slide_latch_hardshell_wallet/slide_latch_hardshell_wallet/content/slide_latch_hardshell_wallet.usdc",
+    "sha256": "89997ebb919b18ed4e8f8cca5c9457c488eb4969518380f77bd77da3c0d243f5",
+    "rigid_bodies": [
+      "/Asset/Case",
+      "/Asset/Lid",
+      "/Asset/Axle",
+      "/Asset/Latch"
+    ],
+    "physics_sha256": "08c632954e3dcb4c7bf20b557f318adb0b2490d5059b208d3412e9b17efbc558"
+  },
+  {
+    "asset": "sliding_door_magnetic_alarm",
+    "file": "models/b47/Q1306183/sliding_door_magnetic_alarm/sliding_door_magnetic_alarm/content/sliding_door_magnetic_alarm.usdc",
+    "sha256": "ad4a4feb79ad88f1596d68e199f454e67db8414e5cbc221a36f1c1f2757ca217",
+    "rigid_bodies": [
+      "/DoorAlarm/Housing",
+      "/DoorAlarm/Magnet",
+      "/DoorAlarm/Cover",
+      "/DoorAlarm/Slider",
+      "/DoorAlarm/LowerScrew",
+      "/DoorAlarm/UpperScrew",
+      "/DoorAlarm/Detent"
+    ],
+    "physics_sha256": "d7c98721fed0b21507d5c64cc7757c07d353e3cd0953b7a09fafc7b7ea476791"
+  },
+  {
+    "asset": "spatula_jar_steel",
+    "file": "models/b2c/Q15148/spatula_jar_steel/spatula_jar_steel/content/spatula_jar_steel.usdc",
+    "sha256": "81bb43bbf9e7f2af8c3078ffe47556d13bd9b7762d2a788f2b2f3cc1dd5c0983",
+    "rigid_bodies": [
+      "/JarSpatula/Body"
+    ],
+    "physics_sha256": "68286a484d4118811ed51be1211404cb590377452983a7cf9a800fd12a9d8a0b"
+  },
+  {
+    "asset": "spinning_top_ring",
+    "file": "models/b30/Q23856/spinning_top_ring/spinning_top_ring/content/spinning_top_ring.usdc",
+    "sha256": "91ea62607cbb9836140f7459922e8d0a63b8721e1adee4aa3f78b7311968decf",
+    "rigid_bodies": [
+      "/SpinningTop/Rotor"
+    ],
+    "physics_sha256": "35d679e5f6c157a7d6d95200cb6995fa4d3c00ff197e830cb33c8b1bfc41676c"
+  },
+  {
+    "asset": "standalone_magnetic_door_alarm",
+    "file": "models/be7/Q1497831/standalone_magnetic_door_alarm/standalone_magnetic_door_alarm/content/standalone_magnetic_door_alarm.usdc",
+    "sha256": "b90b5a7e3df73a1a6be2d6759af669aa33523e13e3e1e1b80461977ebae3c63d",
+    "rigid_bodies": [
+      "/DoorAlarm/Housing",
+      "/DoorAlarm/Cover",
+      "/DoorAlarm/Magnet",
+      "/DoorAlarm/Lock",
+      "/DoorAlarm/Slider"
+    ],
+    "physics_sha256": "a5f8a1fbed6c317149c2d530c22c9bffe9f2e881b8cc3b705e574de1118469ed"
+  },
+  {
+    "asset": "stereo_voice_recorder_with_sliding_battery_cover",
+    "file": "models/b2d/Q121590573/stereo_voice_recorder_with_sliding_battery_cover/stereo_voice_recorder_with_sliding_battery_cover/content/stereo_voice_recorder_with_sliding_battery_cover.usdc",
+    "sha256": "ea9799dcc95fec9a02ddb240fdbc66434b922472a756ee025dd316d1d79051da",
+    "rigid_bodies": [
+      "/Recorder/Case",
+      "/Recorder/Cover",
+      "/Recorder/Switch",
+      "/Recorder/Release",
+      "/Recorder/Record",
+      "/Recorder/Stop",
+      "/Recorder/Previous",
+      "/Recorder/Play",
+      "/Recorder/Next",
+      "/Recorder/Detent"
+    ],
+    "physics_sha256": "9b5995f5cfa12950ebc852a239046db4e885d3ef811e70bfcd6ca41f2f8455f5"
+  },
+  {
+    "asset": "stylus_pda_phone_with_locking_battery_cover",
+    "file": "models/b7b/Q10854779/stylus_pda_phone_with_locking_battery_cover/stylus_pda_phone_with_locking_battery_cover/content/stylus_pda_phone_with_locking_battery_cover.usdc",
+    "sha256": "0157e165dadc76aea4653f44e0a055d3221ebbccfd5f5950f22906d1fabeb1e4",
+    "rigid_bodies": [
+      "/Handset/Case",
+      "/Handset/Battery",
+      "/Handset/Cover",
+      "/Handset/Stylus",
+      "/Handset/Rocker",
+      "/Handset/Release",
+      "/Handset/Call",
+      "/Handset/Home",
+      "/Handset/Back",
+      "/Handset/End",
+      "/Handset/Power"
+    ],
+    "physics_sha256": "967bab9f15e1f1c0f7ae964e10a29bfdca4723c39a702df248f40a73e9890007"
+  },
+  {
+    "asset": "threaded_tail_flashlight",
+    "file": "models/b07/Q235783/threaded_tail_flashlight/threaded_tail_flashlight/content/threaded_tail_flashlight.usdc",
+    "sha256": "589089b23fb804e37cf2f26aaa263d908bb51b5c29869c9469170240e4e66b46",
+    "rigid_bodies": [
+      "/Flashlight/Barrel",
+      "/Flashlight/Tailcap",
+      "/Flashlight/Button"
+    ],
+    "physics_sha256": "e3ff714bc6b0e9ce3161ee61d3a2aae2324862bd2bbedc903c0922fef4638149"
+  },
+  {
+    "asset": "three_position_spice_shaker",
+    "file": "models/b37/Q20014903/three_position_spice_shaker/three_position_spice_shaker/content/three_position_spice_shaker.usdc",
+    "sha256": "45f4b736be3c066dac8e99f883c2543a8fbe41049a5aff7dc1ceb41bdf5d1ae1",
+    "rigid_bodies": [
+      "/Shaker/Jar",
+      "/Shaker/Cap",
+      "/Shaker/Dial"
+    ],
+    "physics_sha256": "92db4e9df2581c61106ad476a5e3dc4042b6a5e16650308af214518d7ddc5d70"
+  },
+  {
+    "asset": "thumb_camera_flip_case_kickstand",
+    "file": "models/bfa/Q107521530/thumb_camera_flip_case_kickstand/thumb_camera_flip_case_kickstand/content/thumb_camera_flip_case_kickstand.usdc",
+    "sha256": "1c28e194f7260ce02e47a91a5120e1dd5930797145bb157ffd3d797709f18cc4",
+    "rigid_bodies": [
+      "/Asset/Case",
+      "/Asset/Camera",
+      "/Asset/Lid",
+      "/Asset/Stand",
+      "/Asset/Power",
+      "/Asset/Record",
+      "/Asset/Shutter"
+    ],
+    "physics_sha256": "bef663aea92e75dfc77dccd87c55d7e2a1e100a65f3c524cc21b2e20cf0313a3"
+  },
+  {
+    "asset": "toothbrush_holder_double_cradle",
+    "file": "models/bb2/Q12409010/toothbrush_holder_double_cradle/toothbrush_holder_double_cradle/content/toothbrush_holder_double_cradle.usdc",
+    "sha256": "8a4b3f5d6acd08422efa42fdde3a3b3ef688ca37f3b7df6e46799dbaad9159a9",
+    "rigid_bodies": [
+      "/Asset/Body"
+    ],
+    "physics_sha256": "09a5017a3984d0065637fcd2d973a9381e55059ef04ca197043b02df28611b54"
+  },
+  {
+    "asset": "toy_boat_ferry",
+    "file": "models/bfb/Q116037371/toy_boat_ferry/toy_boat_ferry/content/toy_boat_ferry.usdc",
+    "sha256": "63ba7e452e69c5d2ed43943659e8e0b4eb37fd8be4e429a3f7589643ed9bc6ea",
+    "rigid_bodies": [
+      "/Asset/Hull"
+    ],
+    "physics_sha256": "ca32db191bd0df16252e83966fa0ad925981f4b6f17bd14b3763e47f22942d3f"
+  },
+  {
+    "asset": "toy_train_freight_plastic",
+    "file": "models/b58/Q1639512/toy_train_freight_plastic/toy_train_freight_plastic/content/toy_train_freight_plastic.usdc",
+    "sha256": "1007a4460a1bb62dae152d54a33d0917b5a9fdbf7bc1297010cc14a659b05c37",
+    "rigid_bodies": [
+      "/Wagon/Body",
+      "/Wagon/Rear",
+      "/Wagon/Front"
+    ],
+    "physics_sha256": "53db17aabef28195cbd77d768529558e5f44f2fc02ca3d02d65e0c96fef7a29b"
+  },
+  {
+    "asset": "unlocked_clamshell_phone",
+    "file": "models/b32/Q116961842/unlocked_clamshell_phone/unlocked_clamshell_phone/content/unlocked_clamshell_phone.usdc",
+    "sha256": "86634ba33038ea36b86dc30ba3a39ae83aa0215688ac0d72e3a38badffc5e109",
+    "rigid_bodies": [
+      "/Phone/Case",
+      "/Phone/Lid",
+      "/Phone/Battery",
+      "/Phone/Cover",
+      "/Phone/KeyCall",
+      "/Phone/KeyUp",
+      "/Phone/KeyOK",
+      "/Phone/KeyDown",
+      "/Phone/KeyEnd",
+      "/Phone/Key3",
+      "/Phone/Key2",
+      "/Phone/Key1",
+      "/Phone/Key6",
+      "/Phone/Key5",
+      "/Phone/Key4",
+      "/Phone/Key9",
+      "/Phone/Key8",
+      "/Phone/Key7",
+      "/Phone/KeyHash",
+      "/Phone/Key0",
+      "/Phone/KeyStar"
+    ],
+    "physics_sha256": "61649d0bc5668762d3ecc1b57e3cf2b6fb79342a15c29dfdfd0bb906f08c63c7"
+  },
+  {
+    "asset": "vase_bud_ceramic",
+    "file": "models/b6b/Q191851/vase_bud_ceramic/vase_bud_ceramic/content/vase_bud_ceramic.usdc",
+    "sha256": "104ac6ab05e9ea3c90a2a47774ce99bd882a070c3eee4ff4979d4860f93c466a",
+    "rigid_bodies": [
+      "/BudVase/Body"
+    ],
+    "physics_sha256": "b3d5b343a87b5f42aa4e33cb1a229b8f7301f4a0ac11ac34550bad0e8a5ce58e"
+  },
+  {
+    "asset": "vegetable_peeler_inline",
+    "file": "models/b2e/Q14894/vegetable_peeler_inline/vegetable_peeler_inline/content/vegetable_peeler_inline.usdc",
+    "sha256": "7760fcb78160d17fa6fc52fdf8177bc68541228723eb5500360fb73f10635afe",
+    "rigid_bodies": [
+      "/Asset/Handle",
+      "/Asset/Blade"
+    ],
+    "physics_sha256": "7381e43934d85d4be6f144989e61418356a3f3aad5ad6c448e1d89f4446d3b31"
+  },
+  {
+    "asset": "wing_corkscrew_compact_lever",
+    "file": "models/b31/Q12337/wing_corkscrew_compact_lever/wing_corkscrew_compact_lever/content/wing_corkscrew_compact_lever.usdc",
+    "sha256": "dac7f6d5c8a3c5df6fe6eefcd668c5b769bd0aa13b7232dac064acdf58bdc2d9",
+    "rigid_bodies": [
+      "/Corkscrew/Frame",
+      "/Corkscrew/Rocker",
+      "/Corkscrew/Spindle",
+      "/Corkscrew/Link"
+    ],
+    "physics_sha256": "969ae73f07cc342607cd02d8fa3ef33dc82f86dda0d83e455f8dd3d32898ec24"
+  }
+]

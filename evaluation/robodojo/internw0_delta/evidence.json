@@ -1,0 +1,20 @@
+{
+  "IW-full-final.zip": "484a716216e78ae8781ece4e636fba0c604037272c6ff675d5af1487b089f008",
+  "checkpoint_sha256": {
+    "P": "344d4221d628462fb8d1f7263fdfeab74ed4701e7e0af25dde4a693b22968aaa",
+    "A": "4af261c78610fa9fe1bf6e37de8378ed1e990a2fb2bbe5fab6979e58f68629c5",
+    "B": "9a8aa6a2ce639102efa54d224ce280228f63b39ec49f658fc389ee2a2097ec42",
+    "C": "6babfbcfa2704a1609c9a909b08bac2f5e471c1fc93993ed58b31891c6026345"
+  },
+  "batches": {
+    "main": {
+      "paired_sha256": "dde3f32c01e2dbd282590857a52a22cd7a91f10ce0ee12744aa8441f0a5515aa",
+      "seed": 2026122422
+    },
+    "repeat": {
+      "paired_sha256": "499246b9e7f981f82729d257f813150be0109b9cb87bef005e40a7b202712600",
+      "seed": 2026122501
+    }
+  },
+  "paired.csv": "ec1b3e05e3143c2cb4cdc85c8034af3694ac76d78a5c4ec51f3ea4f8280a280c"
+}

@@ -1,0 +1,11 @@
+I succeeded on my third attempt. Check hinge, handle, plate and labels anew. My examples are world metres and degrees in (x,y,z,pitch,roll,yaw) order. Only 20 controls execute. Check measured arrivals and slides, as a truncated move can skip the jaw command entirely.
+
+My horizontal bar was at y≈−.21,z≈.27 on a bottom hinge. With the left hand I approached (.006,−.222,.304,36,27,−90) at opening .55, lowered toward y−.214,z.255,roll18 and hooked a finger behind it. Pull toward yourself and down through (−.005,−.279,.25,40,19,−100), (−.006,−.368,.206,33,42,−90), (−.016,−.387,.172,37,51,−90), then clear left/up. Let the door settle fully open before grasping. My first grasp missed registration when the door bounced.
+
+I aimed the right wrist downward above the potato. Project its thick middle through calibrated camera rays onto z≈.025. Align jaws across its short axis, opening .73. Descend to .018 then .014, command .23 with jaw_steps 7 and hold_steps 7. Both slides stayed near 26 mm while lifting to z>.13. Rotate toward horizontal while crossing above the door.
+
+I estimated plate center (−.05,0,.085) by matching the rim across views. Releasing high at .13 failed support, speed, height and centering. Rotation tips the potato upright. Keep gripping and guide it onto its side. My successful right targets were (−.018,−.149,.16,78,0,16), (−.041,−.056,.16,80,0,17), (−.044,−.028,.146,75,0,17), (−.047,−.016,.124,66,0,17). Actual z reached .105 as it tipped flat. Ease grip to .49 and wait. Shift to (−.05,−.004,.103,68,0,17), lower to .098 with .56 grip. Open slowly to .68 then fully, waiting each time. Withdraw backward and up, checking stability.
+
+Clear the door sweep. Slide closed left fingers under the near lip from (−.083,−.464,.017,54,0,−42). With pitch 60–70, lift then push inward along the arc to flush. Clear the handle vertically.
+
+My closed right fingers at pitch90, roll/yaw zero pressed TIME + then START at x.182, z.203 then .122, approaching from y−.22, pressing to −.189 then retracting between keys. START reached y−.181. Both registered despite static 12:00. Check key depression and return.

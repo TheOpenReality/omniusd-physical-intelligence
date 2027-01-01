@@ -1,0 +1,15 @@
+{
+  "sources_sha256": {
+    "policy_evidence_20261221/robodojo/analysis/episodes.csv": "6b2a9a9056d0279e41b899718440b28c89fa6adfde06a4db8ba87558171bd179",
+    "pi05_check/dec22/fresh_repeats/report_b/trials.csv": "b1b1a6b530ab4d2a8aaad5e137438e80771bd22dd0e539257f37f4f8e4343d65",
+    "act_ycb/volume/report/test/episodes.csv": "3a72815af4a33cd285b3b3709db3cf15002957661d924df287e48bfa2a94fb8b",
+    "act_ycb/cross_side/report/test/episodes.csv": "75c72d31647af88ee5a1d15aa1008fda9033afb788ccb8f8cf09731eee3008c9",
+    "act_ycb/fresh_ycb/report/episodes.csv": "2d2bad5bef87459037e8286b4d63477f131c7fd3f068450540be1b329853bcb2"
+  },
+  "csv_sha256": {
+    "dojo.csv": "729016aa90addfb5eb979765f87b638a713289e312f9755ec2eafbf5c3c79f4a",
+    "dual.csv": "4072a0914a5e72867c918d81794059247f483794932a03533f495e10be3b7b5c",
+    "act.csv": "2ee2a7362cad533e32a4b3e81da3bb5ecc68859578d6a272d8f0770a27608729",
+    "act_new.csv": "e2ad6068d7c1603b7489a272cfe5ea16849c44f5f6474e52c470b0c0f538f910"
+  }
+}

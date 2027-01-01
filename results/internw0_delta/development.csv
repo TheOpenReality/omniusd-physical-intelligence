@@ -1,0 +1,6 @@
+layout,archived_success,success,archived_score,score,archived_steps,steps,archived_calls,calls,same_first_rgb_hash,frames_per_video
+0,False,False,0.15,0.15,800,800,80,80,False,801
+1,False,False,0.0,0.15,800,800,80,80,False,801
+2,False,False,0.15,0.15,800,800,80,80,False,801
+3,True,True,1.0,1.0,429,440,43,44,False,441
+4,False,False,0.15,0.15,800,800,80,80,False,801

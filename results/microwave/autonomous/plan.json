@@ -1,0 +1,457 @@
+{
+  "version": "autonomous-v4",
+  "model": "gpt-6.3-astra",
+  "effort": "ultra",
+  "practice_xy_m": [
+    [
+      0.25,
+      -0.338
+    ],
+    [
+      0.226,
+      -0.35
+    ],
+    [
+      0.274,
+      -0.326
+    ]
+  ],
+  "food_xy_m": [
+    [
+      0.351,
+      -0.35
+    ],
+    [
+      0.375,
+      -0.316
+    ],
+    [
+      0.399,
+      -0.334
+    ]
+  ],
+  "practice": [
+    {
+      "channel": "J01",
+      "framework": "JustRUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 1,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "JustRUA-M4-1-practice"
+    },
+    {
+      "channel": "J02",
+      "framework": "JustRUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 2,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "JustRUA-M4-2-practice"
+    },
+    {
+      "channel": "J03",
+      "framework": "JustRUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 3,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "JustRUA-M4-3-practice"
+    },
+    {
+      "channel": "O01",
+      "framework": "Open-RUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 1,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "Open-RUA-M4-1-practice"
+    },
+    {
+      "channel": "O02",
+      "framework": "Open-RUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 2,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "Open-RUA-M4-2-practice"
+    },
+    {
+      "channel": "O03",
+      "framework": "Open-RUA",
+      "phase": "practice",
+      "model": "M4",
+      "placement": 3,
+      "condition": "practice",
+      "reference_ids": [],
+      "id": "Open-RUA-M4-3-practice"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "Open-RUA-M3-1-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A01",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A02",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M3-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A03",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A04",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M3-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A05",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-3-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A06",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M3-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A07",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-2-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A08",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M3-3-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A09",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-1-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A10",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M3-2-direct",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A11",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M3-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M3",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A12",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-1-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A13",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A14",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A15",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A16",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A17",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-3-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A18",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A19",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-2-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A20",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-3-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A21",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-1-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A22",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M1-2-direct",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A23",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M1-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M1",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A24",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-1-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A25",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A26",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A27",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A28",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-2-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A29",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-3-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A30",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-1-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 1,
+      "framework": "Open-RUA",
+      "condition": "rehearsal",
+      "channel": "A31",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-2-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 2,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A32",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-3-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 3,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A33",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-1-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 1,
+      "framework": "JustRUA",
+      "condition": "direct",
+      "channel": "A34",
+      "reference_ids": []
+    },
+    {
+      "id": "Open-RUA-M2-2-direct",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 2,
+      "framework": "Open-RUA",
+      "condition": "direct",
+      "channel": "A35",
+      "reference_ids": []
+    },
+    {
+      "id": "JustRUA-M2-3-rehearsal",
+      "phase": "evaluation",
+      "model": "M2",
+      "placement": 3,
+      "framework": "JustRUA",
+      "condition": "rehearsal",
+      "channel": "A36",
+      "reference_ids": []
+    }
+  ]
+}

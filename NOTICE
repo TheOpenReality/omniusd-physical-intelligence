@@ -1,0 +1,17 @@
+TheOmniUSD Physical Intelligence
+
+The original application source code is licensed under the Apache License,
+Version 2.0. See LICENSE for its terms.
+
+The RoboTwin finite-pose checker is distributed under the MIT License.
+Copyright (c) 2025 Tianxing Chen (陈天行)
+Its license and attribution are preserved in
+data_generation/named_pickup/paired_v2/third_party/robotwin/LICENSE.
+
+TheOmniUSD asset library by TheOpenReality
+https://modelscope.cn/datasets/TheOpenReality/TheOmniUSD-100k
+The dataset listing identifies CC BY-NC-ND 4.0 as its license.
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+The library is planned for separate release. This package includes an
+experiment inventory and checksums. The 3D files are distributed separately.
+See docs/SOURCES.md for scope and docs/WEIGHTS.md for model provenance.

@@ -1,0 +1,8 @@
+isaacsim[all,extscache]==5.1.0
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+torchaudio==2.7.0+cu128
+setuptools<81
+wheel==0.45.1
+ninja
+pip

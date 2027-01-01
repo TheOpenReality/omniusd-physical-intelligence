@@ -1,0 +1,1 @@
+{"success": false, "events_s": {"opened": 4.075, "grasped": 5.341666666666667, "lifted": 5.841666666666667, "placed": 10.141666666666667, "closed": 17.083333333333332, "timer_set": 19.075, "started": 21.408333333333335}, "failures": ["placement_speed"]}

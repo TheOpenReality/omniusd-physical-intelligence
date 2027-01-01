@@ -1,0 +1,5 @@
+split,condition,successes,trials
+unseen,ycb_first,2,240
+unseen,omni_first,23,240
+familiar_new_pose,ycb_first,12,93
+familiar_new_pose,omni_first,21,93

@@ -1,0 +1,6 @@
+{
+  "mass_g": {"009_gelatin_box":97,"010_potted_meat_can":370,"014_lemon":29,"065-a_cups":13,"056_tennis_ball":58,"058_golf_ball":46,"061_foam_brick":28,"077_rubiks_cube":94},
+  "sources": ["https://ycb-benchmarks.s3.amazonaws.com/index.html", "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf#page=8"],
+  "target": ["009_gelatin_box","010_potted_meat_can","014_lemon","065-a_cups"],
+  "test": ["056_tennis_ball","058_golf_ball","061_foam_brick","077_rubiks_cube"]
+}

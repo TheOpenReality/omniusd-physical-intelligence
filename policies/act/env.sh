@@ -1,0 +1,10 @@
+# Source in Bash. Set THEOMNIUSD_WORKDIR first.
+ACT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)"
+source "$ACT_ROOT/common/env.sh"
+export CUDA_VISIBLE_DEVICES="${GPU_ID:-0}"
+export AC="$ACT_ROOT/policies/act" AO="${ACT_OUTPUT:-$L/act}"
+export ACT_PICKUP="${ACT_PICKUP:-$L/single_pickup}"
+export ACT_COLLECT="$ACT_ROOT/data_generation/single_pickup" ACT_EVAL="$ACT_ROOT/evaluation/ycb"
+export GEN="$ACT_ROOT/common/pickup" OUT="$ACT_PICKUP"
+export PYTHONPATH="$AC:$GEN:$ACT_ROOT/common/x5${PYTHONPATH:+:$PYTHONPATH}"
+export TORCH_HOME="${TORCH_HOME:-$BASE/cache/torch}"

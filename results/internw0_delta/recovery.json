@@ -1,0 +1,63 @@
+{
+  "scope": "single observation inference only",
+  "closed_loop": false,
+  "fixture_sha256": "64ce2ee7c400eace7a043182affe77487daad7c0760ef5e6ed6e49f0225d6f20",
+  "rgb_sha256": "b999c3ada56c6db90238f926a84eb601fa95bfde9e4fd01a6faa11db74ad1db1",
+  "noise_seed": 3249550192874782989,
+  "models": {
+    "A": {
+      "step": 3600,
+      "sha256": "4af261c78610fa9fe1bf6e37de8378ed1e990a2fb2bbe5fab6979e58f68629c5",
+      "tensors": 1660,
+      "prediction": [
+        32,
+        14
+      ],
+      "controls": [
+        10,
+        14
+      ],
+      "prediction_log_sha256": "864f6016aaef343bf99b8cf253f42e09929962964f47f0b068a5a3d8e2f24ce0"
+    },
+    "B": {
+      "step": 3600,
+      "sha256": "9a8aa6a2ce639102efa54d224ce280228f63b39ec49f658fc389ee2a2097ec42",
+      "tensors": 1660,
+      "prediction": [
+        32,
+        14
+      ],
+      "controls": [
+        10,
+        14
+      ],
+      "prediction_log_sha256": "7a0749d2fdb3fd1ab51955690e7b6c52c95380c8ea4104efce48c3743f63c889"
+    },
+    "C": {
+      "step": 3600,
+      "sha256": "6babfbcfa2704a1609c9a909b08bac2f5e471c1fc93993ed58b31891c6026345",
+      "tensors": 1660,
+      "prediction": [
+        32,
+        14
+      ],
+      "controls": [
+        10,
+        14
+      ],
+      "prediction_log_sha256": "e6cbf334909c65d6c2b874140b76f2706230c24ded4eea9f907363ce15beeb6f"
+    }
+  },
+  "dev_P": {
+    "phase": "dev",
+    "arm": "P",
+    "seed": 2026122423,
+    "checkpoint": "344d4221d628462fb8d1f7263fdfeab74ed4701e7e0af25dde4a693b22968aaa",
+    "native_sha256": "7fb94c28e7315b43fbf928b2dbdedb2b5f1f6b6fd88dca5222290914d3675859",
+    "successes": 1,
+    "archived_successes": 1,
+    "total": 5,
+    "controls": 3640,
+    "decisions": 364
+  }
+}

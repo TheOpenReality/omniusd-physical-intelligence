@@ -1,0 +1,10 @@
+panel,file,trial,replay,frame_0based,fps,seconds,camera,x,y,width,height,replay_sha256
+a,practice-open.png,O02,Open-RUA-M4-2-practice/replay.mp4,70,24,2.9167,overhead,0,145,960,540,b10a2e42ef38f47526fc2b44d3ac5b74d6d10044a9ac524fe63d04bc1cbe9b4f
+a,practice-grasp.png,O02,Open-RUA-M4-2-practice/replay.mp4,156,24,6.5,right wrist,960,506,480,270,b10a2e42ef38f47526fc2b44d3ac5b74d6d10044a9ac524fe63d04bc1cbe9b4f
+a,practice-release.png,O02,Open-RUA-M4-2-practice/replay.mp4,592,24,24.6667,overhead,116,166,736,414,b10a2e42ef38f47526fc2b44d3ac5b74d6d10044a9ac524fe63d04bc1cbe9b4f
+b,side.png,A17,Open-RUA-M1-2-rehearsal/replay.mp4,127,24,5.2917,overhead,64,202,832,468,6a37352fb8d18b3fe761538db2298ed6f6fe93db491355120502cff8e0e692eb
+b,latch.png,A29,Open-RUA-M2-2-rehearsal/replay.mp4,681,24,28.375,overhead,64,202,832,468,06bc2d7871278ff05f7461cd357a13756d53b933d6296cee354130c5b6e7945d
+b,drop.png,A05,Open-RUA-M3-2-rehearsal/replay.mp4,400,24,16.6667,overhead,64,178,832,468,841fb5a1d13444bca1b3863c6c3238305dd2a919bb6c78e510cbce21a8207aca
+c,close.png,A05,Open-RUA-M3-2-rehearsal/replay.mp4,1130,24,47.0833,overhead,80,176,800,450,841fb5a1d13444bca1b3863c6c3238305dd2a919bb6c78e510cbce21a8207aca
+c,timer.png,A05,Open-RUA-M3-2-rehearsal/replay.mp4,1235,24,51.4583,right wrist,960,488,480,270,841fb5a1d13444bca1b3863c6c3238305dd2a919bb6c78e510cbce21a8207aca
+c,start.png,A05,Open-RUA-M3-2-rehearsal/replay.mp4,1299,24,54.125,right wrist,960,506,480,270,841fb5a1d13444bca1b3863c6c3238305dd2a919bb6c78e510cbce21a8207aca
